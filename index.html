@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+   body {
+  background-color: #F4D04E;
+  display: grid;
+  place-items: center;   /* FULL CENTERING */
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Figtree', sans-serif;
+}
+
+.white-box {
+  background-color: #fff;
+  width: 384px;
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-shadow: 8px 8px 0px rgba(0,0,0,1); /* matches the challenge */
+}
+
+.white-box img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.learning {
+  background-color: #F4D04E;
+  padding: 4px 12px;
+  font-weight: 800;
+  border-radius: 4px;
+  border: none;
+}
+
+.card-body-text {
+  color: #000;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.preset-text {
+  font-size: 24px;
+  line-height: 150%;
+  font-weight: 800;
+}
+
+.preset-text2 {
+  color: #666;
+  font-size: 16px;
+  line-height: 150%;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-logo img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+.preset-text:hover{
+  color:#F4D04E;
+}
+  </style>
+</head>
+
+<body>
+<div class="white-box">
+<img src="assets/images/illustration-article.svg"></img>
+<div class="card-body">
+<button class="learning">Learning</button>
+<p class="card-body-text">Published 21 December 2023</p>
+<p class="preset-text">HTML & CSS foundations</p>
+<p class="preset-text2">These languages are the backbone of every website, defining structure, content, and presentation.</p>
+<div class="footer-logo"> 
+  <img  src="assets/images/image-avatar.webp"></img>
+  <p>Greg Hooper</p>
+  <span></span>
+</div>
+</div>
+
+</div>
+  
+ 
+</body>
+</html>
